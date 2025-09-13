@@ -1,0 +1,183 @@
+@media screen and (max-width:1000px) {
+    body .container .register-page .register ul {
+        width: 30%;
+    }
+
+    body .container .register-page .login .logo img {
+        width: 40%;
+    }
+
+}
+
+@media screen and (max-width:855px) {
+    body .container .register-page .login .title h2 {
+        font-size: 20px;
+
+    }
+
+    body .container .register-page .login .title p {
+        font-size: 10px;
+    }
+
+    body .container .register-page .login a {
+        font-size: 13px;
+    }
+
+    body .container .register-page .register h2 {
+        font-size: 20px;
+    }
+
+    body .container .register-page .register h4 {
+        font-size: 11px;
+    }
+
+    body .container .register-page .register ul li svg {
+        font-size: 20px;
+    }
+
+    body .container .register-page .register form .form-item input::placeholder {
+        font-size: 12px;
+    }
+
+    body .container .register-page .register form button {
+        font-size: 12px;
+    }
+
+
+}
+
+@media screen and (max-width:700px) {
+    body .container .register-page .register ul {
+        width: 35%;
+    }
+
+    body .container .register-page .login .logo img {
+        width: 50%;
+    }
+
+}
+
+@media screen and (max-width:660px) {
+    body .container .register-page .register form button {
+        width: 35%;
+    }
+}
+
+@media screen and (max-width:580px) {
+    body .container .register-page .register ul {
+        width: 45%;
+    }
+
+    body .container .register-page .login .logo img {
+        width: 60%;
+    }
+
+}
+
+@media screen and (max-width:570px) {
+    body .container .register-page {
+        background-color: white;
+        display: flex;
+        flex-direction: column-reverse;
+        justify-content: space-between;
+        align-items: center;
+        border-radius: 10px;
+        height: 100%;
+        width: 100%;
+        box-shadow: 0px 0px 20px 0px #767676;
+    }
+
+    body .container .register-page .register {
+        width: 100%;
+        height: 75%;
+    }
+
+
+    body .container .register-page .login .logo img {
+        width: 20%;
+    }
+
+    body .container .register-page .login {
+        width: 100%;
+        height: 25%;
+        border-radius: 0;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-start;
+        align-items: center;
+    }
+
+    body .container .register-page .login .title {
+        width: 40%;
+    }
+
+    body .container .register-page .login .title h2 {
+        margin-bottom: 2%;
+    }
+
+    body .container .register-page .login a {
+        padding: 2% 5%;
+        margin-top: 0;
+        margin-right: 1.5%;
+    }
+
+    body .container .register-page .login .title h2 {
+        margin-bottom: 4%;
+    }
+
+
+
+}
+
+@media screen and (max-width:480px) {
+    body .container .register-page .login .logo img {
+        width: 22%;
+    }
+}
+
+@media screen and (min-height:900px) {
+    body .container .register-page .register h2 {
+        font-size: 45px;
+    }
+
+    body .container .register-page .register ul li {
+        height: 53px;
+        width: 53px;
+    }
+
+    body .container .register-page .register ul {
+        width: 60%;
+    }
+
+    body .container .register-page .register h4 {
+        font-size: 19px;
+    }
+
+    body .container .register-page .register ul li svg {
+        font-size: 30px;
+    }
+
+    body .container .register-page .register form .form-item {
+        width: 60%;
+    }
+
+    body .container .register-page .register form .form-item input {
+        height: 40px;
+    }
+
+    body .container .register-page .register form .form-item input::placeholder {
+        font-size: 18px;
+    }
+
+    body .container .register-page .register form button {
+        font-size: 26px;
+        width: 50%;
+        border-radius: 30px;
+        -webkit-border-radius: 30px;
+        -moz-border-radius: 30px;
+        -ms-border-radius: 30px;
+        -o-border-radius: 30px;
+    }
+}

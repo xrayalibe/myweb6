@@ -1,0 +1,260 @@
+@import url("stylereset.css");
+
+
+@font-face {
+    font-family: "vazir";
+    src: url("../fonts/vazir-font-v16.1.0/Vazir.eot") format("eot"),
+        url("../fonts/vazir-font-v16.1.0/Vazir.woff") format("woff"),
+        url("../fonts/vazir-font-v16.1.0/Vazir.woff2") format("woff2"),
+        url("../fonts/vazir-font-v16.1.0/Vazir.ttf") format("ttf");
+}
+
+body {
+    direction: rtl;
+    font-family: "vazir" !important;
+    outline: none;
+    background-image: url("../images/background.svg");
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    cursor: pointer;
+    transition: all .3s ease-in-out;
+}
+
+body .container {
+    width: 85%;
+    height: 98%;
+    margin: auto;
+    padding: 2.5% 0;
+    box-sizing: border-box;
+}
+
+body .container .register-page {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    height: 100%;
+    width: 100%;
+    box-shadow: 0px 0px 20px 0px #767676;
+}
+
+body .container .register-page .register {
+    width: 75%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+body .container .register-page .register h2 {
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 1.5%;
+    color: #9361CF;
+}
+
+
+body .container .register-page .register ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 20%;
+    margin-bottom: 1.5%;
+}
+
+body .container .register-page .register h4 {
+    margin-bottom: 1.5%;
+    color: #6c6c6c;
+    font-size: 13px;
+}
+
+body .container .register-page .register ul li {
+    border-radius: 100%;
+    height: 40px;
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px #9361CF solid;
+    position: relative;
+    background-color: transparent;
+    overflow: hidden;
+}
+
+body .container .register-page .register ul li:hover::before {
+    height: 100%;
+    width: 100%;
+}
+
+body .container .register-page .register ul li::before {
+    content: "";
+    position: absolute;
+    background-color: #9B74CA;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 0;
+    height: 0;
+    z-index: 0;
+    transition: all .4s ease-in-out;
+}
+
+body .container .register-page .register ul li a {
+    text-decoration: none;
+    color: black;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+body .container .register-page .register ul li svg {
+    font-size: 24px;
+    position: relative;
+    z-index: 2;
+}
+
+body .container .register-page .register form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100%;
+    height: 40%;
+}
+
+body .container .register-page .register form .form-item {
+    width: 45%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body .container .register-page .register form .form-item svg {
+    margin-left: 2%;
+    color: #6c6c6c;
+    transition: all .3s ease-in-out;
+
+}
+
+body .container .register-page .register form .form-item input {
+    width: 80%;
+    font-family: "vazir";
+    height: 25px;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid #6c6c6c;
+    transition: all .3s ease-in-out;
+}
+
+body .container .register-page .register form .form-item input:focus {
+    border-bottom: 1px solid #000000;
+}
+
+
+
+body .container .register-page .register form button {
+    font-family: "vazir";
+    margin-top: 2.5%;
+    border: none;
+    width: 20%;
+    padding: 1% 0;
+    font-size: 15px;
+    border-radius: 23px;
+    background-color: #9361CF;
+    color: #FFF;
+    -webkit-border-radius: 23px;
+    -moz-border-radius: 23px;
+    -ms-border-radius: 23px;
+    -o-border-radius: 23px;
+}
+
+body .container .register-page .register form button:hover {
+    background-color: #a684cf;
+}
+
+body .container .register-page .login {
+    width: 25%;
+    height: 100%;
+    background-image: url("../images/background2.svg");
+    background-size: cover;
+    background-position: center;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+body .container .register-page .login .logo {
+    width: 95%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    position: absolute;
+    top: 0;
+}
+
+body .container .register-page .login .logo img {
+    width: 30%;
+}
+
+body .container .register-page .login .title {
+    width: 80%;
+    text-align: center;
+    color: #fff;
+}
+
+body .container .register-page .login .title h2 {
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 10%;
+}
+
+body .container .register-page .login .title p {
+    font-size: 13px;
+    line-height: 23px;
+}
+
+body .container .register-page .login a {
+    text-decoration: none;
+    font-family: "vazir";
+    color: #fff;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    border: 1px solid #fff;
+    border-radius: 25px;
+    padding: 4% 10%;
+    font-size: 15px;
+    text-align: center;
+    transition: all .3s ease-in-out;
+    -webkit-border-radius: 25px;
+    -moz-border-radius: 25px;
+    -ms-border-radius: 25px;
+    -o-border-radius: 25px;
+    margin-top: 10%;
+}
+
+body .container .register-page .login a:hover {
+    background-color: #ffffff33;
+}

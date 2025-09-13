@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Isolation_Mode" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 238.5 188.6">
+  <!-- Generator: Adobe Illustrator 29.7.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 8)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #ff7be3;
+      }
+
+      .st1 {
+        fill: #c3ffff;
+        font-family: ArialMT, Arial;
+        font-size: 34.74px;
+      }
+
+      .st1, .st2 {
+        isolation: isolate;
+      }
+
+      .st3 {
+        fill: none;
+      }
+
+      .st4 {
+        fill: #00c1ff;
+      }
+    </style>
+  </defs>
+  <g>
+    <polygon class="st0" points="160.2 7.9 113 42.9 113 7.9 160.2 7.9"/>
+    <g>
+      <polygon class="st0" points="99.4 7.9 99.4 49.4 66.8 73.6 66.8 40.5 1.7 40.5 1.7 7.9 99.4 7.9"/>
+      <polygon class="st4" points="99.2 65.6 99.2 177.6 67.7 177.5 67.7 89.1 99.2 65.6"/>
+      <polygon class="st4" points="237.4 112 113.5 112 113.5 143.5 209.8 143.5 237.4 112"/>
+      <polygon class="st4" points="144.5 35.1 144.5 142.8 113 142.8 113 59.1 144.5 35.1"/>
+    </g>
+  </g>
+  <rect class="st3" x="113" y="157" width="127.5" height="32"/>
+  <g class="st2">
+    <text class="st1" transform="translate(103.98 180.63) scale(.9 1)"><tspan x="0" y="0">TopLearn</tspan></text>
+  </g>
+</svg>
